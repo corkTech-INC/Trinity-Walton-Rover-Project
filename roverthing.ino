@@ -1,12 +1,16 @@
 
 //defines pin numbers
-int ENA = 3;
-int ENB = 5;
+int ENA = 3; //red
+int ENB = 5; //blue
+// A is left motor, B is right motor
 
-int IN1 = 8;
-int IN2 = 9; 
-int IN3 = 10;
-int IN4 = 11; 
+int IN1 = 8; // - left motor input1
+int IN2 = 9; // - left motor input2
+int IN3 = 10; // - right motor input1
+int IN4 = 11; // - right motor input 2
+
+int lMotorSpeed = 255;
+int rMotorSpeed = 200;
 
 void setup() {
 
@@ -24,8 +28,8 @@ void setup() {
 
 void loop() {
 //sets the speed of the motor to the MAXXXXX
-  analogWrite(ENA, 255);
-  analogWrite(ENB, 255);
+  analogWrite(ENA, lMotorSpeed);
+  analogWrite(ENB, rMotorSpeed);
 
 //gets both motors in the foward moving position
   digitalWrite(IN1, HIGH);
