@@ -16,6 +16,7 @@ An autonomous two-wheel rover built to navigate a continuous white-line track on
 - If it is going to the left and the right sensor activated it would slow down the right wheel to steer itself back on track (and vice versa for the left side)
 
 ## Wiring notes
+![Circuit Diagram](Circuit%20Diagram.png)
 - Use a 7-12 V battery pack (The one in the diagram uses 2xAA as a placeholder)
 - **Keep the 5V-EN Jumper ON** This black cap covering the 2 pins behind VCC port keeps the L298N's 5V regulator on, so your Arduino receives a safe voltage.
 - Remove the `ENA` and the `ENB` jumpers, to enable PWM
