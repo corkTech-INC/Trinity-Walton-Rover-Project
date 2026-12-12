@@ -17,7 +17,7 @@ An autonomous two-wheel rover built to navigate a continuous white-line track on
 
 ## Wiring notes
 ![Circuit Diagram](Circuit%20Diagram.png)
-- Use a 7-12 V battery pack (The one in the diagram uses 2xAA as a placeholder)
+- Use a 7-12 V battery pack so your parts have enough power.
 - **Keep the 5V-EN Jumper ON** This black cap covering the 2 pins behind VCC port keeps the L298N's 5V regulator on, so your Arduino receives a safe voltage.
 - Remove the `ENA` and the `ENB` jumpers, to enable PWM
 - Make sure that all the components(Arduino, sensors) connect to the battery's negative wire (sharing a common ground).
